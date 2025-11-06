@@ -1,0 +1,18 @@
+IO_LOC  "clk"      V22;
+IO_PORT "clk"      IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_LOC  "rst_n"    AA13;
+IO_PORT "rst_n"    IO_TYPE=LVCMOS33 PULL_MODE=UP   BANK_VCCIO=3.3;
+
+// HC-05 Bluetooth pins
+IO_LOC  "bt_state" C19;   // HC-05 STATE (input)
+IO_PORT "bt_state" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_LOC  "bt_rxd"   C20;   // HC-05 TXD -> FPGA RX (input)
+IO_PORT "bt_rxd"   IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_LOC  "bt_txd"   D19;   // HC-05 RXD -> FPGA TX (output)
+IO_PORT "bt_txd"   IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_LOC  "bt_en"    F19;   // HC-05 EN/KEY (output, keep low for normal)
+IO_PORT "bt_en"    IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+
+// Servo control pin
+IO_LOC  "servo_pwm" A16;
+IO_PORT "servo_pwm" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
